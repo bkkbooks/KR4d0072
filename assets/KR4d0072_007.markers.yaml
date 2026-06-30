@@ -1,0 +1,1158 @@
+canonical_identifier: bkk:krp/KR4d0072/bkk/v1/markers/7
+seq: 7
+markers:
+  front:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR4d0072_WYG_007-1a01}
+  - {type: variant, offset: 0, length: 17, content: 欽定四庫全書嘉祐集巻七宋蘇洵撰洪範, SBCK: 六經}
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR4d0072_WYG_007-1a02}
+  - {type: indent, offset: 0, content: 　, id: KR4d0072_krp_007-bkkind1}
+  - {type: substitution, offset: 3, original: 巻, replacement: 卷, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3741}}
+  - {type: 'kr:newline', offset: 5, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl2}
+  - {type: line-break, offset: 5, content: '', id: KR4d0072_WYG_007-1a03}
+  - {type: indent, offset: 5, content: 　　　　　　　　　　　　, id: KR4d0072_krp_007-bkkind2}
+  - {type: indent, offset: 6, content: 　, id: KR4d0072_krp_007-bkkind3}
+  - {type: indent, offset: 8, content: 　, id: KR4d0072_krp_007-bkkind4}
+  - {type: 'kr:newline', offset: 9, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl3}
+  - {type: line-break, offset: 9, content: '', id: KR4d0072_WYG_007-1a04}
+  - {type: indent, offset: 9, content: 　　, id: KR4d0072_krp_007-bkkind5}
+  - {type: variant, offset: 12, length: 4, content: 叙洪範其, SBCK: 易論聖人之道得禮而信得易而尊信之而}
+  - {type: 'kr:newline', offset: 13, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl4}
+  - {type: line-break, offset: 13, content: '', id: KR4d0072_WYG_007-1a05}
+  - {type: variant, offset: 18, length: 4, content: 行歟何説, SBCK: 廢尊之而不敢廢故聖人之道所以不廢}
+  - {type: substitution, offset: 21, original: 説, replacement: 說, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3528}}
+  - {type: variant, offset: 23, length: 0, content: '', SBCK: 禮爲}
+  - {type: variant, offset: 24, length: 1, content: 多, SBCK: 明}
+  - {type: variant, offset: 26, length: 1, content: 行, SBCK: 易爲之幽也生民之初無貴賤無尊卑無長㓜不耕而不飢不􅁞而不寒故其民逸民之苦勞而樂逸也若水之走下而聖人}
+  - {type: variant, offset: 28, length: 0, content: '', SBCK: 獨爲}
+  - {type: variant, offset: 29, length: 5, content: 寡也曰諸儒, SBCK: 君臣而使天下貴役賤爲之父子而使天下尊役卑爲之兄弟而使天下長役幼􅁞而後衣耕而後食率天下而勞之一聖人之力固非足以勝天下之民之衆而其所以能奪其樂而易之以其所苦而天下之民亦遂肯弃逸而即勞欣然戴之以爲君師而遵蹈其法制者禮則}
+  - {type: 'kr:newline', offset: 34, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl5}
+  - {type: line-break, offset: 34, content: '', id: KR4d0072_WYG_007-1a06}
+  - {type: variant, offset: 37, length: 5, content: 譬諸律令其, SBCK: 聖人之}
+  - {type: variant, offset: 44, length: 4, content: 者非不欲, SBCK: 禮也其􅀃曰天下無貴賤無尊卑無長㓜是}
+  - {type: variant, offset: 50, length: 2, content: 難犯, SBCK: 相殺無巳也不耕而食鳥獸之肉不􅁞而衣鳥獸之皮是鳥獸與人相食無巳也有貴賤有尊卑有長幼則人不相殺食吾之所耕而衣吾之所􅁞則鳥獸與人不相食人之好生也甚於逸而惡死也甚於勞聖人奪其逸死而與之勞生此雖三尺豎子知所趨避矣故其道之所以信於天下而不可廢者爲之明也雖然明則易逹易逹則褻褻則易廢聖人懼其道之廢而天下復於亂也然後作易觀天地之象以爲爻通隂陽之變以爲卦考􅀑神之情以爲辭探之茫茫索之冥冥童而習之白首而不得其源故天下視聖人如神之幽如天之髙尊其人而其敎亦隨而尊故其道之所以尊於天下而不敢廢者易爲之幽也凡人之所以見信者以其中無所不可測者也人之所以獲尊者以其中有所不可窺者也是以禮無所不可測}
+  - {type: page-break, offset: 50, content: '', id: KR4d0072_SBCK_006-1b}
+  - {type: variant, offset: 54, length: 6, content: 避矣及吏胥舞, SBCK: 有所不可窺故天下}
+  - {type: 'kr:newline', offset: 55, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl6}
+  - {type: line-break, offset: 55, content: '', id: KR4d0072_WYG_007-1a07}
+  - {type: variant, offset: 61, length: 0, content: '', SBCK: 人信聖人之道而尊之不然}
+  - {type: variant, offset: 62, length: 7, content: 千機百穽吁可畏, SBCK: 易者豈聖人務爲新竒祕怪以夸後丗邪聖人不因天下之至神則無所施其敎卜筮者天下之至神}
+  - {type: variant, offset: 70, length: 0, content: '', SBCK: 而卜者聽乎天而人不預焉者也筮者決之天而營之人者也􅀛漫而無理者也灼荆而鑚之方功義弓惟其所爲而人何預焉聖人曰是純乎天技耳技何所施吾敎於是取筮}
+  - {type: page-break, offset: 70, content: '', id: KR4d0072_SBCK_006-2a}
+  - {type: variant, offset: 71, length: 18, content: 洪範亦猶是耳吾病其然因作三論大抵斥末, SBCK: 筮之所以或爲陽或爲隂者必自分}
+  - {type: 'kr:newline', offset: 76, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl7}
+  - {type: line-break, offset: 76, content: '', id: KR4d0072_WYG_007-1a08}
+  - {type: variant, offset: 90, length: 17, content: 歸本褒經而擊傳剗磨瑕垢以見聖祕復列, SBCK: 爲}
+  - {type: 'kr:newline', offset: 97, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl8}
+  - {type: page-break, offset: 97, content: '', id: KR4d0072_WYG_007-1b, image: WYG1104/WYG1104-0887b.png}
+  - {type: 'kr:newline', offset: 97, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl9}
+  - {type: line-break, offset: 97, content: '', id: KR4d0072_WYG_007-1b01}
+  - {type: variant, offset: 108, length: 1, content: 圖, SBCK: 始掛}
+  - {type: variant, offset: 110, length: 15, content: 以指其謬一以形吾意噫人吾知乎不, SBCK: ''}
+  - {type: 'kr:newline', offset: 118, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl10}
+  - {type: line-break, offset: 118, content: '', id: KR4d0072_WYG_007-1b02}
+  - {type: variant, offset: 128, length: 1, content: 謂, SBCK: 爲一而掛之也揲之以四}
+  - {type: variant, offset: 130, length: 5, content: 求異夫先儒, SBCK: 知其爲四}
+  - {type: variant, offset: 136, length: 0, content: '', SBCK: 揲之也歸竒於扐吾知其爲一爲二爲三爲四而歸之也人也分而爲二吾不知其爲幾而分之也天也聖人曰是天人參焉道也道有所施吾敎矣於是因而作易}
+  - {type: variant, offset: 137, length: 10, content: 為新竒也洪範論上洪範, SBCK: 神天下}
+  - {type: 'kr:newline', offset: 139, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl11}
+  - {type: line-break, offset: 139, content: '', id: KR4d0072_WYG_007-1b03}
+  - {type: 'kr:newline', offset: 141, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl12}
+  - {type: line-break, offset: 141, content: '', id: KR4d0072_WYG_007-1b04}
+  - {type: indent, offset: 141, content: 　　, id: KR4d0072_krp_007-bkkind6}
+  - {type: 'kr:newline', offset: 145, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl13}
+  - {type: line-break, offset: 145, content: '', id: KR4d0072_WYG_007-1b05}
+  - {type: variant, offset: 148, length: 3, content: 原出扵, SBCK: 耳目而其道遂尊而不廢此聖人用其機權以持}
+  - {type: substitution, offset: 150, original: 扵, replacement: 于, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3889}}
+  - {type: variant, offset: 152, length: 39, content: 而畀之禹禹傳之箕子箕子死後世有孔安國為之注劉向父子為之傳孔頴達為之疏是一聖五賢, SBCK: 下}
+  - {type: 'kr:newline', offset: 166, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl14}
+  - {type: line-break, offset: 166, content: '', id: KR4d0072_WYG_007-1b06}
+  - {type: 'kr:newline', offset: 187, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl15}
+  - {type: line-break, offset: 187, content: '', id: KR4d0072_WYG_007-1b07}
+  - {type: variant, offset: 193, length: 10, content: 未始不欲人君審其法從, SBCK: 而濟}
+  - {type: variant, offset: 205, length: 2, content: 矣禹, SBCK: 於無窮也禮論夫人之情安於其所常爲無故而變其俗則其勢必不後聖人之始作禮也不因其勢之可以危亡困辱之者以厭服其心而徒欲使之輕去其舊而樂就吾法不能也故無故而使之事君無故而使之事父無故而使之事兄彼其初非如今之人知君父兄之不事則不可也而遂翻然以從我者吾以耻厭服其心也彼爲吾君彼爲吾父彼爲吾兄聖人曰彼爲吾君父兄何以異於我於是坐其君}
+  - {type: page-break, offset: 205, content: '', id: KR4d0072_SBCK_006-2b}
+  - {type: 'kr:newline', offset: 208, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl16}
+  - {type: line-break, offset: 208, content: '', id: KR4d0072_WYG_007-1b08}
+  - {type: variant, offset: 208, length: 2, content: 箕子, SBCK: 其父以及其兄而已立於其旁且俛首屈膝於其前以爲禮而謂}
+  - {type: variant, offset: 211, length: 7, content: 言經也幽微宏深, SBCK: 拜率天下之人而使之拜其君父兄夫無故而使之拜其君無故而使之拜其父無故而使之拜其兄則天下之人將復嗤􅀏以爲迂怪而不從而君父兄又}
+  - {type: variant, offset: 221, length: 13, content: 俄而曉者經之常也然而所審當, SBCK: 不}
+  - {type: 'kr:newline', offset: 229, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl17}
+  - {type: page-break, offset: 229, content: '', id: KR4d0072_WYG_007-2a, image: WYG1104/WYG1104-0887c.png}
+  - {type: 'kr:newline', offset: 229, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl18}
+  - {type: line-break, offset: 229, content: '', id: KR4d0072_WYG_007-2a01}
+  - {type: variant, offset: 236, length: 5, content: 統所從當得, SBCK: 臣子弟之拜而徒爲}
+  - {type: variant, offset: 242, length: 1, content: 端, SBCK: 君父兄於}
+  - {type: variant, offset: 244, length: 8, content: 故宜責孔劉輩今求, SBCK: 聖人者又有術焉以厭服其心而使}
+  - {type: 'kr:newline', offset: 250, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl19}
+  - {type: line-break, offset: 250, content: '', id: KR4d0072_WYG_007-2a02}
+  - {type: variant, offset: 253, length: 23, content: 於其所謂注與傳與疏者而不獲故明其統舉其端而欲人, SBCK: 肯拜眞}
+  - {type: 'kr:newline', offset: 271, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl20}
+  - {type: line-break, offset: 271, content: '', id: KR4d0072_WYG_007-2a03}
+  - {type: variant, offset: 277, length: 77, content: 審従之易也夫致至治縂乎大法樹大法本乎五行理五行資乎五事正五事賴乎皇極五行含羅九疇者也五事檢御五行者也皇極裁節五事者也儻終扵身驗扵氣則終始常道之次靡有不順焉, SBCK: 父兄}
+  - {type: substitution, offset: 278, original: 従, replacement: 從, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4395}}
+  - {type: substitution, offset: 286, original: 縂, replacement: 總, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3613}}
+  - {type: 'kr:newline', offset: 292, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl21}
+  - {type: line-break, offset: 292, content: '', id: KR4d0072_WYG_007-2a04}
+  - {type: 'kr:newline', offset: 313, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl22}
+  - {type: line-break, offset: 313, content: '', id: KR4d0072_WYG_007-2a05}
+  - {type: 'kr:newline', offset: 334, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl23}
+  - {type: line-break, offset: 334, content: '', id: KR4d0072_WYG_007-2a06}
+  - {type: substitution, offset: 337, original: 扵, replacement: 于, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3889}}
+  - {type: substitution, offset: 340, original: 扵, replacement: 于, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3889}}
+  - {type: 'kr:newline', offset: 355, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl24}
+  - {type: line-break, offset: 355, content: '', id: KR4d0072_WYG_007-2a07}
+  - {type: variant, offset: 356, length: 1, content: 含, SBCK: 聖}
+  - {type: variant, offset: 357, length: 1, content: 羅, SBCK: 人}
+  - {type: variant, offset: 359, length: 2, content: 其統, SBCK: 果何術}
+  - {type: variant, offset: 362, length: 9, content: 裁節者其端也執其端, SBCK: 耻之}
+  - {type: variant, offset: 372, length: 3, content: 御其統, SBCK: 巳}
+  - {type: 'kr:newline', offset: 376, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl25}
+  - {type: line-break, offset: 376, content: '', id: KR4d0072_WYG_007-2a08}
+  - {type: variant, offset: 379, length: 1, content: 正, SBCK: 將欲以禮法天下之民故先自治其身使天下皆信其言曰此人也其言}
+  - {type: variant, offset: 382, length: 5, content: 耳今夫皇極, SBCK: 是必不可不如是也故聖人曰天下有不拜其君父兄者吾不與}
+  - {type: variant, offset: 388, length: 1, content: 建, SBCK: 齒而天下之人亦曰彼將不與我齒}
+  - {type: variant, offset: 390, length: 29, content: 貌必恭恭作肅言必従従作乂視必明明作哲聽必聰聰作謀思必睿睿作, SBCK: 於是相率以拜其君父兄以求齒於}
+  - {type: 'kr:newline', offset: 397, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl26}
+  - {type: page-break, offset: 397, content: '', id: KR4d0072_WYG_007-2b, image: WYG1104/WYG1104-0887d.png}
+  - {type: 'kr:newline', offset: 397, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl27}
+  - {type: line-break, offset: 397, content: '', id: KR4d0072_WYG_007-2b01}
+  - {type: substitution, offset: 398, original: 従, replacement: 從, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4395}}
+  - {type: substitution, offset: 399, original: 従, replacement: 從, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4395}}
+  - {type: 'kr:newline', offset: 419, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl28}
+  - {type: line-break, offset: 419, content: '', id: KR4d0072_WYG_007-2b02}
+  - {type: variant, offset: 420, length: 85, content: 如此則五行得其性雨暘燠寒風皆時而五福應矣若夫皇極之不建也貌不恭厥咎狂言不従厥咎僣視不明厥咎豫聽不聰厥咎急思不睿厥咎䝉如此則五行失其性雨暘燠寒風皆常而六極應矣噫曰得曰時曰福, SBCK: ''}
+  - {type: 'kr:newline', offset: 440, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl29}
+  - {type: line-break, offset: 440, content: '', id: KR4d0072_WYG_007-2b03}
+  - {type: substitution, offset: 456, original: 従, replacement: 從, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4395}}
+  - {type: 'kr:newline', offset: 461, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl30}
+  - {type: line-break, offset: 461, content: '', id: KR4d0072_WYG_007-2b04}
+  - {type: 'kr:newline', offset: 482, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl31}
+  - {type: line-break, offset: 482, content: '', id: KR4d0072_WYG_007-2b05}
+  - {type: 'kr:newline', offset: 503, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl32}
+  - {type: line-break, offset: 503, content: '', id: KR4d0072_WYG_007-2b06}
+  - {type: variant, offset: 506, length: 382, content: 君孰不欲趨之曰失曰常曰極人君孰不欲逃之然而罕能者諸儒之過也夫禹之疇分之則㡬五十矣諸儒不求所為統與端者顧為之傳則嚮之五十又將百焉人之心一固不能兼百難之而不行也欲行之莫若歸之易百歸之五十五十歸之九九歸之三三五行也五事也皇極也而又以皇極裁節五事五事得而五行從是三卒歸之一也然則所守不亦約而易乎所守約而易則人君孰欲棄得取失棄時取常棄福取極哉以一治三以三治九以九治五十以五十治百天意也禹意也箕子意也洪範論中并圖或曰古人言洪範莫深於歆向之傳吾嘗學而得之矣今觀子之論子其未之學耶何遽反之也子之論曰皇極裁節五事其建不建為五事之得失傳則擬五事而言之其咎其罰其極與五事比非所以裁節五事也子又曰皇極建則五福應皇極不建則六極應傳則條福極而配之貌與言與視與聽與思與皇極又非皇極兼獲福極也然則劉之傳子之論孰得乎曰爾以箕子之知洪範與歆向之知孰愈必曰箕子之知愈也則吾従之彼歆向拂箕子意矣吾復何取哉, SBCK: ''}
+  - {type: 'kr:newline', offset: 524, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl33}
+  - {type: line-break, offset: 524, content: '', id: KR4d0072_WYG_007-2b07}
+  - {type: substitution, offset: 542, original: 㡬, replacement: 幾, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3151}}
+  - {type: 'kr:newline', offset: 545, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl34}
+  - {type: line-break, offset: 545, content: '', id: KR4d0072_WYG_007-2b08}
+  - {type: 'kr:newline', offset: 566, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl35}
+  - {type: page-break, offset: 566, content: '', id: KR4d0072_WYG_007-3a, image: WYG1104/WYG1104-0888a.png}
+  - {type: 'kr:newline', offset: 566, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl36}
+  - {type: line-break, offset: 566, content: '', id: KR4d0072_WYG_007-3a01}
+  - {type: 'kr:newline', offset: 587, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl37}
+  - {type: line-break, offset: 587, content: '', id: KR4d0072_WYG_007-3a02}
+  - {type: 'kr:newline', offset: 608, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl38}
+  - {type: line-break, offset: 608, content: '', id: KR4d0072_WYG_007-3a03}
+  - {type: 'kr:newline', offset: 629, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl39}
+  - {type: line-break, offset: 629, content: '', id: KR4d0072_WYG_007-3a04}
+  - {type: 'kr:newline', offset: 650, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl40}
+  - {type: line-break, offset: 650, content: '', id: KR4d0072_WYG_007-3a05}
+  - {type: 'kr:newline', offset: 671, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl41}
+  - {type: line-break, offset: 671, content: '', id: KR4d0072_WYG_007-3a06}
+  - {type: 'kr:newline', offset: 692, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl42}
+  - {type: line-break, offset: 692, content: '', id: KR4d0072_WYG_007-3a07}
+  - {type: 'kr:newline', offset: 700, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl43}
+  - {type: line-break, offset: 700, content: '', id: KR4d0072_WYG_007-3a08}
+  - {type: indent, offset: 700, content: 　　, id: KR4d0072_krp_007-bkkind7}
+  - {type: punctuation, offset: 704, content: (, id: KR4d0072_krp_007-bkkpn1}
+  - {type: punctuation, offset: 706, content: /, id: KR4d0072_krp_007-bkkpn2}
+  - {type: punctuation, offset: 706, content: ), id: KR4d0072_krp_007-bkkpn3}
+  - {type: 'kr:newline', offset: 706, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl44}
+  - {type: page-break, offset: 706, content: '', id: KR4d0072_WYG_007-3b, image: WYG1104/WYG1104-0888b.png}
+  - {type: 'kr:newline', offset: 706, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl45}
+  - {type: line-break, offset: 706, content: '', id: KR4d0072_WYG_007-3b01}
+  - {type: 'kr:newline', offset: 727, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl46}
+  - {type: line-break, offset: 727, content: '', id: KR4d0072_WYG_007-3b02}
+  - {type: 'kr:newline', offset: 748, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl47}
+  - {type: line-break, offset: 748, content: '', id: KR4d0072_WYG_007-3b03}
+  - {type: 'kr:newline', offset: 769, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl48}
+  - {type: line-break, offset: 769, content: '', id: KR4d0072_WYG_007-3b04}
+  - {type: 'kr:newline', offset: 790, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl49}
+  - {type: line-break, offset: 790, content: '', id: KR4d0072_WYG_007-3b05}
+  - {type: 'kr:newline', offset: 811, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl50}
+  - {type: line-break, offset: 811, content: '', id: KR4d0072_WYG_007-3b06}
+  - {type: 'kr:newline', offset: 832, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl51}
+  - {type: line-break, offset: 832, content: '', id: KR4d0072_WYG_007-3b07}
+  - {type: 'kr:newline', offset: 853, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl52}
+  - {type: line-break, offset: 853, content: '', id: KR4d0072_WYG_007-3b08}
+  - {type: substitution, offset: 873, original: 従, replacement: 從, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4395}}
+  - {type: 'kr:newline', offset: 874, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl53}
+  - {type: page-break, offset: 874, content: '', id: KR4d0072_WYG_007-4a, image: WYG1104/WYG1104-0888c.png}
+  - {type: 'kr:newline', offset: 874, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl54}
+  - {type: line-break, offset: 874, content: '', id: KR4d0072_WYG_007-4a01}
+  - {type: variant, offset: 891, length: 9, content: 豈不知求従箕子乎求, SBCK: 聖人者必欲天下}
+  - {type: 'kr:newline', offset: 895, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl55}
+  - {type: line-break, offset: 895, content: '', id: KR4d0072_WYG_007-4a02}
+  - {type: substitution, offset: 895, original: 従, replacement: 從, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4395}}
+  - {type: variant, offset: 901, length: 26, content: 過深而惑之愈甚矣歆向之惑始于福極分應五事遂强為之説故, SBCK: 拜}
+  - {type: 'kr:newline', offset: 916, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl56}
+  - {type: line-break, offset: 916, content: '', id: KR4d0072_WYG_007-4a03}
+  - {type: substitution, offset: 925, original: 説, replacement: 說, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3528}}
+  - {type: variant, offset: 928, length: 8, content: 失寖廣而有五焉今, SBCK: 君父兄何也}
+  - {type: 'kr:newline', offset: 937, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl57}
+  - {type: line-break, offset: 937, content: '', id: KR4d0072_WYG_007-4a04}
+  - {type: variant, offset: 937, length: 98, content: 傳以極之惡福之攸好徳歸諸貌極之憂福之康寧歸諸言極之疾福之夀歸諸視極之貧福之富歸諸聽極之凶短折福之考終命歸諸思所謂福止此而巳所謂極則未盡其弱焉遂曲引皇極以足之皇極非五事匹其不建之咎止一極之弱哉其失一, SBCK: 微權}
+  - {type: substitution, offset: 946, original: 徳, replacement: 德, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4493}}
+  - {type: 'kr:newline', offset: 958, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl58}
+  - {type: line-break, offset: 958, content: '', id: KR4d0072_WYG_007-4a05}
+  - {type: 'kr:newline', offset: 979, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl59}
+  - {type: line-break, offset: 979, content: '', id: KR4d0072_WYG_007-4a06}
+  - {type: 'kr:newline', offset: 1000, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl60}
+  - {type: line-break, offset: 1000, content: '', id: KR4d0072_WYG_007-4a07}
+  - {type: 'kr:newline', offset: 1021, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl61}
+  - {type: line-break, offset: 1021, content: '', id: KR4d0072_WYG_007-4a08}
+  - {type: variant, offset: 1036, length: 22, content: 且逆而極順而福傳之例也至皇之不極則其極既弱矣, SBCK: 彼爲}
+  - {type: 'kr:newline', offset: 1042, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl62}
+  - {type: page-break, offset: 1042, content: '', id: KR4d0072_WYG_007-4b, image: WYG1104/WYG1104-0888d.png}
+  - {type: 'kr:newline', offset: 1042, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl63}
+  - {type: line-break, offset: 1042, content: '', id: KR4d0072_WYG_007-4b01}
+  - {type: variant, offset: 1059, length: 82, content: 不識皇之極則天將以何福應之哉若曰五福皆應則皇之不極惡憂疾貧凶短折曷不偕應哉此乃自廢其例其失二也箕子謂咎曰狂僣豫急䝉而巳罰曰雨暘燠寒風而已今傳又増咎以眊増罰以隂此其揠, SBCK: 君彼爲吾父彼爲吾兄}
+  - {type: 'kr:newline', offset: 1063, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl64}
+  - {type: line-break, offset: 1063, content: '', id: KR4d0072_WYG_007-4b02}
+  - {type: 'kr:newline', offset: 1084, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl65}
+  - {type: line-break, offset: 1084, content: '', id: KR4d0072_WYG_007-4b03}
+  - {type: 'kr:newline', offset: 1105, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl66}
+  - {type: line-break, offset: 1105, content: '', id: KR4d0072_WYG_007-4b04}
+  - {type: 'kr:newline', offset: 1126, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl67}
+  - {type: line-break, offset: 1126, content: '', id: KR4d0072_WYG_007-4b05}
+  - {type: substitution, offset: 1130, original: 増, replacement: 增, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4486}}
+  - {type: substitution, offset: 1134, original: 増, replacement: 增, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4486}}
+  - {type: variant, offset: 1144, length: 1, content: 言, SBCK: 拜不用於丗吾與之皆坐於此皆立於此比肩而行于此無}
+  - {type: variant, offset: 1146, length: 1, content: 就, SBCK: 異也吾一旦而怒奮手舉挺而搏逐之可也何則彼其心常以爲吾儕也何則不見其異於吾也聖人知人之安於逸而苦於勞故使貴者逸而賤者勞且又知坐之爲逸而立且拜者之爲勞也故舉其君父兄坐之於上而使之立且拜於下明日彼將有怒作於心者徐而自思之必曰此吾嚮之所坐而拜之且立於其下者也聖人}
+  - {type: page-break, offset: 1146, content: '', id: KR4d0072_SBCK_006-3a}
+  - {type: 'kr:newline', offset: 1147, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl68}
+  - {type: line-break, offset: 1147, content: '', id: KR4d0072_WYG_007-4b06}
+  - {type: variant, offset: 1148, length: 7, content: 謬况眊與䝉無異, SBCK: 使之逸}
+  - {type: variant, offset: 1156, length: 3, content: 隂可兼, SBCK: 使我勞是賤於彼也奮手舉挺以搏逐}
+  - {type: variant, offset: 1160, length: 0, content: '', SBCK: 吾心不安焉刻木}
+  - {type: variant, offset: 1161, length: 2, content: 别名, SBCK: 爲人朝夕而拜}
+  - {type: variant, offset: 1164, length: 2, content: 得乎, SBCK: 他日析之以爲薪而猶且忌之彼}
+  - {type: variant, offset: 1167, length: 4, content: 失三也經, SBCK: 始木焉巳拜}
+  - {type: 'kr:newline', offset: 1168, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl69}
+  - {type: line-break, offset: 1168, content: '', id: KR4d0072_WYG_007-4b07}
+  - {type: variant, offset: 1172, length: 3, content: 首五行, SBCK: 猶且不敢以爲薪故聖人以其微權}
+  - {type: variant, offset: 1176, length: 3, content: 次五事, SBCK: 使天下尊其君父兄而權}
+  - {type: variant, offset: 1180, length: 10, content: 徒以五行天而五事人人, SBCK: 又}
+  - {type: 'kr:newline', offset: 1189, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl70}
+  - {type: line-break, offset: 1189, content: '', id: KR4d0072_WYG_007-4b08}
+  - {type: variant, offset: 1193, length: 0, content: '', SBCK: 告人故}
+  - {type: variant, offset: 1194, length: 0, content: '', SBCK: 之以耻嗚呼其事如此然後君父兄得以安其尊而至于今今之匹夫匹婦莫不知拜其君父兄乃曰拜起坐立禮之末也不知聖人其始之敎民拜起坐立如此之勞也此聖人之所慮而作易以神其敎也樂論禮之始作也難而易行旣行也易而難乆}
+  - {type: variant, offset: 1195, length: 1, content: 耳, SBCK: 下未知君之爲君父之爲父兄之爲兄而聖人爲之君父兄天下未有以異其君父兄而聖人爲之拜起坐立天下未肯靡}
+  - {type: page-break, offset: 1195, content: '', id: KR4d0072_SBCK_006-3b}
+  - {type: variant, offset: 1197, length: 2, content: 五行, SBCK: 以從我拜起坐立而聖人身先}
+  - {type: variant, offset: 1200, length: 6, content: 逆順必視五事, SBCK: 以耻嗚呼其亦難矣天下惡夫死也乆矣聖人招}
+  - {type: variant, offset: 1207, length: 3, content: 得失使, SBCK: 曰來}
+  - {type: 'kr:newline', offset: 1210, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl71}
+  - {type: page-break, offset: 1210, content: '', id: KR4d0072_WYG_007-5a, image: WYG1104/WYG1104-0889a.png}
+  - {type: 'kr:newline', offset: 1210, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl72}
+  - {type: line-break, offset: 1210, content: '', id: KR4d0072_WYG_007-5a01}
+  - {type: variant, offset: 1211, length: 32, content: 為傳必以五事先五行借如傳貌之不恭是謂不肅厥咎狂則木不曲直厥罰常雨, SBCK: 生尔旣而}
+  - {type: 'kr:newline', offset: 1231, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl73}
+  - {type: line-break, offset: 1231, content: '', id: KR4d0072_WYG_007-5a02}
+  - {type: variant, offset: 1244, length: 92, content: 餘亦如之察劉之心非不欲爾盖五行盡扵思無以周皇極苟如庶驗増之則雖惷亦怪駭矣故離五行五事而為觧以蔽其釁其失四也傳之於木其説以為貌矣及火土金水則思言視聽殊不及焉自相駮亂其失五也夫九疇之扵五行, SBCK: 法}
+  - {type: 'kr:newline', offset: 1252, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl74}
+  - {type: line-break, offset: 1252, content: '', id: KR4d0072_WYG_007-5a03}
+  - {type: substitution, offset: 1256, original: 盖, replacement: 蓋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1129}}
+  - {type: substitution, offset: 1260, original: 扵, replacement: 于, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3889}}
+  - {type: substitution, offset: 1271, original: 増, replacement: 增, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4486}}
+  - {type: 'kr:newline', offset: 1273, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl75}
+  - {type: line-break, offset: 1273, content: '', id: KR4d0072_WYG_007-5a04}
+  - {type: substitution, offset: 1275, original: 惷, replacement: 蠢, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1570}}
+  - {type: substitution, offset: 1288, original: 觧, replacement: 解, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3270}}
+  - {type: 'kr:newline', offset: 1294, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl76}
+  - {type: line-break, offset: 1294, content: '', id: KR4d0072_WYG_007-5a05}
+  - {type: substitution, offset: 1302, original: 説, replacement: 說, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3528}}
+  - {type: 'kr:newline', offset: 1315, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl77}
+  - {type: line-break, offset: 1315, content: '', id: KR4d0072_WYG_007-5a06}
+  - {type: substitution, offset: 1333, original: 扵, replacement: 于, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3889}}
+  - {type: 'kr:newline', offset: 1336, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl78}
+  - {type: line-break, offset: 1336, content: '', id: KR4d0072_WYG_007-5a07}
+  - {type: variant, offset: 1338, length: 9, content: 條而入者惟二箕子陳, SBCK: 生天下}
+  - {type: variant, offset: 1348, length: 886, content: 盖有深㫖矣五事一也庶驗二也驗之肅乂哲謀聖一出扵五事事之貌言視聽思一出於五行此理之自然可不條而入之乎其他八政五紀三徳稽疑福極其大歸雖無越扵五行五事非可條而入之者也條而入之非理之自然故其傳必鉤牽扳援文致而强附之然後可以僅知此福此極之所以應此事者立言如此其亦勞矣且傳於福極既爾則於八政五紀三徳稽疑亦當爾而今又不爾何也經曰五皇極皇建其有極斂時五福用敷錫厥庶民此言皇極建而五福備使經云皇極之不建則必以六極易五福矣焉在其條而入之乎且皇極九疇之尤貴者故聖人位之扵中以貫上下譬若庶驗然曰雨曰暘曰燠曰寒曰風曰時時於雨暘燠寒風各冠其上耳又可列之以為一驗乎若是則劉之傳惑且强明矣噫傳之法二劉唱之班固志之後之史志五行者孰不師而效之世之讀者乆孰不従而然之是以膠為一論莫有考正吾得無言哉一圖指傳之謬一圖形今之意貌恭肅木曲直時雨皇極言從乂金從革時暘視明哲火炎上時燠五福之建聽聰謀水潤下時寒思睿聖土稼穡時風貌不恭狂木不曲直常雨皇極言不從僣金不從革常暘視不明豫火不炎上常燠六極不建聽不聰急水不潤下常寒思不睿䝉土不稼穡常風洪範論下吾既剔去傳疵以粹經猶有祕處而先儒不白其意或解失其㫖者非一今辨正以申之經曰鯀陻洪水汩陳其五行帝乃震怒不畀洪範九疇夫五行一疇耳一汨而九不畀盖五行綱九疇綱壊而目廢也然則五行之汨非五事之失乎五事之失非皇極之不建乎盖箕子微見其統與端矣經之次第五行也以生數至於五事也求之五行則相尅何也従五常斯與相尅合矣先民之論五行也水性智而事聽火性禮而事視木性仁而事貌金性義而事言土性信而事思及其論五常也以為徳莫大於仁仁或失於弱故以義斷之義或失扵剛故以禮莭之禮或失扵拘故以智通之智或失扵詐故以信正之此五常次第所以然也五事従之所以亦然也三八政曰食曰貨曰祀曰賓曰師五者不以官名之鄭康成以食為稷以貨為司貨賄以賓為大行人是三百六十官箕子扵九疇中區區焉錯舉其八耳孔穎達則曰司貨賄大行人皆事主非復民政夫事雖非民亦未害為政孔之失滋甚焉吾以為不然箕子言國家之政無越是八者周公制禮酌而用之故建六官以主八政食與貨則天官祀與賓則春官師則夏官司空則冬官司徒則地官司寇則秋官此得其正矣七稽疑擇建立卜筮人孔安國謂知卜筮人而立之夫知卜筮, SBCK: ''}
+  - {type: substitution, offset: 1348, original: 盖, replacement: 蓋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1129}}
+  - {type: 'kr:newline', offset: 1357, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl79}
+  - {type: line-break, offset: 1357, content: '', id: KR4d0072_WYG_007-5a08}
+  - {type: substitution, offset: 1370, original: 扵, replacement: 于, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3889}}
+  - {type: 'kr:newline', offset: 1378, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl80}
+  - {type: page-break, offset: 1378, content: '', id: KR4d0072_WYG_007-5b, image: WYG1104/WYG1104-0889b.png}
+  - {type: 'kr:newline', offset: 1378, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl81}
+  - {type: line-break, offset: 1378, content: '', id: KR4d0072_WYG_007-5b01}
+  - {type: 'kr:newline', offset: 1399, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl82}
+  - {type: line-break, offset: 1399, content: '', id: KR4d0072_WYG_007-5b02}
+  - {type: substitution, offset: 1404, original: 徳, replacement: 德, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4493}}
+  - {type: substitution, offset: 1415, original: 扵, replacement: 于, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3889}}
+  - {type: 'kr:newline', offset: 1420, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl83}
+  - {type: line-break, offset: 1420, content: '', id: KR4d0072_WYG_007-5b03}
+  - {type: 'kr:newline', offset: 1441, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl84}
+  - {type: line-break, offset: 1441, content: '', id: KR4d0072_WYG_007-5b04}
+  - {type: 'kr:newline', offset: 1462, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl85}
+  - {type: line-break, offset: 1462, content: '', id: KR4d0072_WYG_007-5b05}
+  - {type: 'kr:newline', offset: 1484, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl86}
+  - {type: line-break, offset: 1484, content: '', id: KR4d0072_WYG_007-5b06}
+  - {type: substitution, offset: 1490, original: 徳, replacement: 德, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4493}}
+  - {type: 'kr:newline', offset: 1505, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl87}
+  - {type: line-break, offset: 1505, content: '', id: KR4d0072_WYG_007-5b07}
+  - {type: 'kr:newline', offset: 1526, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl88}
+  - {type: line-break, offset: 1526, content: '', id: KR4d0072_WYG_007-5b08}
+  - {type: 'kr:newline', offset: 1547, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl89}
+  - {type: page-break, offset: 1547, content: '', id: KR4d0072_WYG_007-6a, image: WYG1104/WYG1104-0889c.png}
+  - {type: 'kr:newline', offset: 1547, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl90}
+  - {type: line-break, offset: 1547, content: '', id: KR4d0072_WYG_007-6a01}
+  - {type: 'kr:newline', offset: 1568, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl91}
+  - {type: line-break, offset: 1568, content: '', id: KR4d0072_WYG_007-6a02}
+  - {type: substitution, offset: 1571, original: 扵, replacement: 于, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3889}}
+  - {type: 'kr:newline', offset: 1589, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl92}
+  - {type: line-break, offset: 1589, content: '', id: KR4d0072_WYG_007-6a03}
+  - {type: 'kr:newline', offset: 1610, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl93}
+  - {type: line-break, offset: 1610, content: '', id: KR4d0072_WYG_007-6a04}
+  - {type: 'kr:newline', offset: 1631, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl94}
+  - {type: line-break, offset: 1631, content: '', id: KR4d0072_WYG_007-6a05}
+  - {type: 'kr:newline', offset: 1652, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl95}
+  - {type: line-break, offset: 1652, content: '', id: KR4d0072_WYG_007-6a06}
+  - {type: substitution, offset: 1655, original: 乆, replacement: 久, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3214}}
+  - {type: substitution, offset: 1658, original: 従, replacement: 從, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4395}}
+  - {type: 'kr:newline', offset: 1673, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl96}
+  - {type: line-break, offset: 1673, content: '', id: KR4d0072_WYG_007-6a07}
+  - {type: 'kr:newline', offset: 1677, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl97}
+  - {type: line-break, offset: 1677, content: '', id: KR4d0072_WYG_007-6a08}
+  - {type: indent, offset: 1677, content: 　　, id: KR4d0072_krp_007-bkkind8}
+  - {type: 'kr:newline', offset: 1683, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl98}
+  - {type: page-break, offset: 1683, content: '', id: KR4d0072_WYG_007-7a, image: WYG1104/WYG1104-0890a.png}
+  - {type: 'kr:newline', offset: 1683, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl99}
+  - {type: line-break, offset: 1683, content: '', id: KR4d0072_WYG_007-7a01}
+  - {type: indent, offset: 1683, content: 　, id: KR4d0072_krp_007-bkkind9}
+  - {type: 'kr:newline', offset: 1683, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl100}
+  - {type: line-break, offset: 1683, content: '', id: KR4d0072_WYG_007-7a02}
+  - {type: indent, offset: 1683, content: 　, id: KR4d0072_krp_007-bkkind10}
+  - {type: 'kr:newline', offset: 1683, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl101}
+  - {type: line-break, offset: 1683, content: '', id: KR4d0072_WYG_007-7a03}
+  - {type: indent, offset: 1683, content: 　, id: KR4d0072_krp_007-bkkind11}
+  - {type: 'kr:newline', offset: 1683, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl102}
+  - {type: line-break, offset: 1683, content: '', id: KR4d0072_WYG_007-7a04}
+  - {type: indent, offset: 1683, content: 　, id: KR4d0072_krp_007-bkkind12}
+  - {type: 'kr:newline', offset: 1683, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl103}
+  - {type: line-break, offset: 1683, content: '', id: KR4d0072_WYG_007-7a05}
+  - {type: indent, offset: 1683, content: 　　, id: KR4d0072_krp_007-bkkind13}
+  - {type: 'kr:newline', offset: 1689, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl104}
+  - {type: line-break, offset: 1689, content: '', id: KR4d0072_WYG_007-7a06}
+  - {type: indent, offset: 1689, content: 　　　, id: KR4d0072_krp_007-bkkind14}
+  - {type: indent, offset: 1692, content: 　　, id: KR4d0072_krp_007-bkkind15}
+  - {type: indent, offset: 1695, content: 　　, id: KR4d0072_krp_007-bkkind16}
+  - {type: 'kr:newline', offset: 1697, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl105}
+  - {type: line-break, offset: 1697, content: '', id: KR4d0072_WYG_007-7a07}
+  - {type: indent, offset: 1699, content: 　, id: KR4d0072_krp_007-bkkind17}
+  - {type: indent, offset: 1702, content: 　　, id: KR4d0072_krp_007-bkkind18}
+  - {type: indent, offset: 1705, content: 　　, id: KR4d0072_krp_007-bkkind19}
+  - {type: 'kr:newline', offset: 1707, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl106}
+  - {type: line-break, offset: 1707, content: '', id: KR4d0072_WYG_007-7a08}
+  - {type: indent, offset: 1707, content: 　　　, id: KR4d0072_krp_007-bkkind20}
+  - {type: indent, offset: 1710, content: 　　, id: KR4d0072_krp_007-bkkind21}
+  - {type: indent, offset: 1713, content: 　　, id: KR4d0072_krp_007-bkkind22}
+  - {type: indent, offset: 1715, content: 　, id: KR4d0072_krp_007-bkkind23}
+  - {type: 'kr:newline', offset: 1717, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl107}
+  - {type: page-break, offset: 1717, content: '', id: KR4d0072_WYG_007-7b, image: WYG1104/WYG1104-0890b.png}
+  - {type: 'kr:newline', offset: 1717, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl108}
+  - {type: line-break, offset: 1717, content: '', id: KR4d0072_WYG_007-7b01}
+  - {type: indent, offset: 1719, content: 　, id: KR4d0072_krp_007-bkkind24}
+  - {type: indent, offset: 1722, content: 　　, id: KR4d0072_krp_007-bkkind25}
+  - {type: indent, offset: 1725, content: 　　, id: KR4d0072_krp_007-bkkind26}
+  - {type: 'kr:newline', offset: 1727, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl109}
+  - {type: line-break, offset: 1727, content: '', id: KR4d0072_WYG_007-7b02}
+  - {type: indent, offset: 1727, content: 　　　, id: KR4d0072_krp_007-bkkind27}
+  - {type: indent, offset: 1730, content: 　　, id: KR4d0072_krp_007-bkkind28}
+  - {type: indent, offset: 1733, content: 　　, id: KR4d0072_krp_007-bkkind29}
+  - {type: 'kr:newline', offset: 1735, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl110}
+  - {type: line-break, offset: 1735, content: '', id: KR4d0072_WYG_007-7b03}
+  - {type: indent, offset: 1735, content: 　　　, id: KR4d0072_krp_007-bkkind30}
+  - {type: indent, offset: 1739, content: 　, id: KR4d0072_krp_007-bkkind31}
+  - {type: indent, offset: 1743, content: 　, id: KR4d0072_krp_007-bkkind32}
+  - {type: 'kr:newline', offset: 1745, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl111}
+  - {type: line-break, offset: 1745, content: '', id: KR4d0072_WYG_007-7b04}
+  - {type: indent, offset: 1747, content: 　, id: KR4d0072_krp_007-bkkind33}
+  - {type: indent, offset: 1751, content: 　, id: KR4d0072_krp_007-bkkind34}
+  - {type: indent, offset: 1755, content: 　, id: KR4d0072_krp_007-bkkind35}
+  - {type: 'kr:newline', offset: 1757, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl112}
+  - {type: line-break, offset: 1757, content: '', id: KR4d0072_WYG_007-7b05}
+  - {type: indent, offset: 1757, content: 　　　, id: KR4d0072_krp_007-bkkind36}
+  - {type: indent, offset: 1761, content: 　, id: KR4d0072_krp_007-bkkind37}
+  - {type: indent, offset: 1765, content: 　, id: KR4d0072_krp_007-bkkind38}
+  - {type: indent, offset: 1767, content: 　, id: KR4d0072_krp_007-bkkind39}
+  - {type: 'kr:newline', offset: 1769, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl113}
+  - {type: line-break, offset: 1769, content: '', id: KR4d0072_WYG_007-7b06}
+  - {type: indent, offset: 1771, content: 　, id: KR4d0072_krp_007-bkkind40}
+  - {type: indent, offset: 1775, content: 　, id: KR4d0072_krp_007-bkkind41}
+  - {type: indent, offset: 1779, content: 　, id: KR4d0072_krp_007-bkkind42}
+  - {type: 'kr:newline', offset: 1781, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl114}
+  - {type: line-break, offset: 1781, content: '', id: KR4d0072_WYG_007-7b07}
+  - {type: indent, offset: 1781, content: 　　　, id: KR4d0072_krp_007-bkkind43}
+  - {type: indent, offset: 1785, content: 　, id: KR4d0072_krp_007-bkkind44}
+  - {type: indent, offset: 1789, content: 　, id: KR4d0072_krp_007-bkkind45}
+  - {type: 'kr:newline', offset: 1791, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl115}
+  - {type: line-break, offset: 1791, content: '', id: KR4d0072_WYG_007-7b08}
+  - {type: indent, offset: 1791, content: 　　, id: KR4d0072_krp_007-bkkind46}
+  - {type: 'kr:newline', offset: 1795, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl116}
+  - {type: page-break, offset: 1795, content: '', id: KR4d0072_WYG_007-8a, image: WYG1104/WYG1104-0890c.png}
+  - {type: 'kr:newline', offset: 1795, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl117}
+  - {type: line-break, offset: 1795, content: '', id: KR4d0072_WYG_007-8a01}
+  - {type: 'kr:newline', offset: 1816, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl118}
+  - {type: line-break, offset: 1816, content: '', id: KR4d0072_WYG_007-8a02}
+  - {type: 'kr:newline', offset: 1837, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl119}
+  - {type: line-break, offset: 1837, content: '', id: KR4d0072_WYG_007-8a03}
+  - {type: 'kr:newline', offset: 1858, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl120}
+  - {type: line-break, offset: 1858, content: '', id: KR4d0072_WYG_007-8a04}
+  - {type: substitution, offset: 1862, original: 盖, replacement: 蓋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1129}}
+  - {type: substitution, offset: 1869, original: 壊, replacement: 壞, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4343}}
+  - {type: 'kr:newline', offset: 1879, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl121}
+  - {type: line-break, offset: 1879, content: '', id: KR4d0072_WYG_007-8a05}
+  - {type: substitution, offset: 1897, original: 盖, replacement: 蓋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1129}}
+  - {type: 'kr:newline', offset: 1900, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl122}
+  - {type: line-break, offset: 1900, content: '', id: KR4d0072_WYG_007-8a06}
+  - {type: 'kr:newline', offset: 1921, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl123}
+  - {type: line-break, offset: 1921, content: '', id: KR4d0072_WYG_007-8a07}
+  - {type: substitution, offset: 1931, original: 従, replacement: 從, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4395}}
+  - {type: 'kr:newline', offset: 1942, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl124}
+  - {type: line-break, offset: 1942, content: '', id: KR4d0072_WYG_007-8a08}
+  - {type: 'kr:newline', offset: 1963, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl125}
+  - {type: page-break, offset: 1963, content: '', id: KR4d0072_WYG_007-8b, image: WYG1104/WYG1104-0890d.png}
+  - {type: 'kr:newline', offset: 1963, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl126}
+  - {type: line-break, offset: 1963, content: '', id: KR4d0072_WYG_007-8b01}
+  - {type: 'kr:newline', offset: 1984, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl127}
+  - {type: line-break, offset: 1984, content: '', id: KR4d0072_WYG_007-8b02}
+  - {type: substitution, offset: 1985, original: 徳, replacement: 德, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4493}}
+  - {type: substitution, offset: 2003, original: 扵, replacement: 于, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3889}}
+  - {type: 'kr:newline', offset: 2005, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl128}
+  - {type: line-break, offset: 2005, content: '', id: KR4d0072_WYG_007-8b03}
+  - {type: substitution, offset: 2013, original: 扵, replacement: 于, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3889}}
+  - {type: substitution, offset: 2023, original: 扵, replacement: 于, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3889}}
+  - {type: 'kr:newline', offset: 2026, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl129}
+  - {type: line-break, offset: 2026, content: '', id: KR4d0072_WYG_007-8b04}
+  - {type: substitution, offset: 2041, original: 従, replacement: 從, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4395}}
+  - {type: 'kr:newline', offset: 2047, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl130}
+  - {type: line-break, offset: 2047, content: '', id: KR4d0072_WYG_007-8b05}
+  - {type: 'kr:newline', offset: 2068, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl131}
+  - {type: line-break, offset: 2068, content: '', id: KR4d0072_WYG_007-8b06}
+  - {type: 'kr:newline', offset: 2089, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl132}
+  - {type: line-break, offset: 2089, content: '', id: KR4d0072_WYG_007-8b07}
+  - {type: substitution, offset: 2095, original: 扵, replacement: 于, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3889}}
+  - {type: 'kr:newline', offset: 2110, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl133}
+  - {type: line-break, offset: 2110, content: '', id: KR4d0072_WYG_007-8b08}
+  - {type: 'kr:newline', offset: 2131, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl134}
+  - {type: page-break, offset: 2131, content: '', id: KR4d0072_WYG_007-9a, image: WYG1104/WYG1104-0891a.png}
+  - {type: 'kr:newline', offset: 2131, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl135}
+  - {type: line-break, offset: 2131, content: '', id: KR4d0072_WYG_007-9a01}
+  - {type: 'kr:newline', offset: 2152, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl136}
+  - {type: line-break, offset: 2152, content: '', id: KR4d0072_WYG_007-9a02}
+  - {type: 'kr:newline', offset: 2173, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl137}
+  - {type: line-break, offset: 2173, content: '', id: KR4d0072_WYG_007-9a03}
+  - {type: 'kr:newline', offset: 2194, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl138}
+  - {type: line-break, offset: 2194, content: '', id: KR4d0072_WYG_007-9a04}
+  - {type: 'kr:newline', offset: 2215, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl139}
+  - {type: line-break, offset: 2215, content: '', id: KR4d0072_WYG_007-9a05}
+  - {type: 'kr:newline', offset: 2236, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl140}
+  - {type: line-break, offset: 2236, content: '', id: KR4d0072_WYG_007-9a06}
+  - {type: variant, offset: 2237, length: 0, content: '', SBCK: 之人視其嚮也如此之危而今也如此之安則冝何從故當其時雖難而易行旣行也天下之人視君父兄如頭足之}
+  - {type: variant, offset: 2238, length: 5, content: 為鮮矣孜孜, SBCK: 待别白而後識視拜起坐立如寢食之不待告語而後從事雖}
+  - {type: variant, offset: 2244, length: 5, content: 以擇此為事, SBCK: 百人從之一人不從}
+  - {type: variant, offset: 2250, length: 1, content: 委, SBCK: 其}
+  - {type: variant, offset: 2251, length: 1, content: 瑣, SBCK: 勢}
+  - {type: variant, offset: 2253, length: 2, content: 亦甚, SBCK: 得遽至}
+  - {type: variant, offset: 2256, length: 4, content: 吾意卜筮, SBCK: 死天下之人不知其初之無禮而死而見其今之無禮而不}
+  - {type: 'kr:newline', offset: 2257, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl141}
+  - {type: line-break, offset: 2257, content: '', id: KR4d0072_WYG_007-9a07}
+  - {type: variant, offset: 2261, length: 33, content: 神人所諒而従者導之善人必諒而従之蜀荘是矣導之惡人亦諒而従之邱子明是, SBCK: 乎死}
+  - {type: substitution, offset: 2266, original: 従, replacement: 從, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4395}}
+  - {type: substitution, offset: 2275, original: 従, replacement: 從, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4395}}
+  - {type: 'kr:newline', offset: 2278, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl142}
+  - {type: line-break, offset: 2278, content: '', id: KR4d0072_WYG_007-9a08}
+  - {type: substitution, offset: 2278, original: 荘, replacement: 莊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4420}}
+  - {type: substitution, offset: 2288, original: 従, replacement: 從, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4395}}
+  - {type: variant, offset: 2295, length: 0, content: '', SBCK: 則曰}
+  - {type: variant, offset: 2297, length: 1, content: 懼, SBCK: 欺}
+  - {type: variant, offset: 2298, length: 1, content: 後, SBCK: 我}
+  - {type: 'kr:newline', offset: 2299, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl143}
+  - {type: page-break, offset: 2299, content: '', id: KR4d0072_WYG_007-9b, image: WYG1104/WYG1104-0891b.png}
+  - {type: 'kr:newline', offset: 2299, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl144}
+  - {type: line-break, offset: 2299, content: '', id: KR4d0072_WYG_007-9b01}
+  - {type: variant, offset: 2299, length: 1, content: 人, SBCK: 故}
+  - {type: variant, offset: 2300, length: 1, content: 輕, SBCK: 當}
+  - {type: variant, offset: 2302, length: 54, content: 職使有如邱子明輩故曰擇建立卜筮人謂擇賢也不然司空司徒司宼其擇之又當甚扵此云者彼天子之卿不若卜筮之官為後世所輕, SBCK: 時}
+  - {type: 'kr:newline', offset: 2320, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl145}
+  - {type: line-break, offset: 2320, content: '', id: KR4d0072_WYG_007-9b02}
+  - {type: substitution, offset: 2329, original: 宼, replacement: 寇, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3635}}
+  - {type: substitution, offset: 2336, original: 扵, replacement: 于, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3889}}
+  - {type: 'kr:newline', offset: 2341, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl146}
+  - {type: line-break, offset: 2341, content: '', id: KR4d0072_WYG_007-9b03}
+  - {type: variant, offset: 2357, length: 12, content: 婦人孺子知其不可不擇故也, SBCK: 易而難乆}
+  - {type: 'kr:newline', offset: 2362, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl147}
+  - {type: line-break, offset: 2362, content: '', id: KR4d0072_WYG_007-9b04}
+  - {type: variant, offset: 2374, length: 5, content: 言枝分派别, SBCK: 所恃以勝天下之勞逸者獨有死生之􅀃耳死生之􅀃}
+  - {type: variant, offset: 2380, length: 8, content: 得其源紛莫可曉譬, SBCK: 信於天下則勞逸}
+  - {type: 'kr:newline', offset: 2383, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl148}
+  - {type: line-break, offset: 2383, content: '', id: KR4d0072_WYG_007-9b05}
+  - {type: variant, offset: 2389, length: 94, content: 日月五星十二次二十八舍使昧者觀之固憒憒如也不知晷度躔次的不可紊差之𣺌忽寒暑乖逆吾故於洪範明其統舉其端削劉之惑繩孔之失使經意炳然如従璣衡中窺天文矣洪範論後序吾論洪範以五福六極系皇極之建與不建, SBCK: 􅀃將出}
+  - {type: 'kr:newline', offset: 2404, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl149}
+  - {type: line-break, offset: 2404, content: '', id: KR4d0072_WYG_007-9b06}
+  - {type: substitution, offset: 2422, original: 𣺌, replacement: 渺, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1279}}
+  - {type: 'kr:newline', offset: 2425, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl150}
+  - {type: line-break, offset: 2425, content: '', id: KR4d0072_WYG_007-9b07}
+  - {type: 'kr:newline', offset: 2446, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl151}
+  - {type: line-break, offset: 2446, content: '', id: KR4d0072_WYG_007-9b08}
+  - {type: substitution, offset: 2453, original: 従, replacement: 從, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4395}}
+  - {type: 'kr:newline', offset: 2461, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl152}
+  - {type: page-break, offset: 2461, content: '', id: KR4d0072_WYG_007-10a, image: WYG1104/WYG1104-0891c.png}
+  - {type: 'kr:newline', offset: 2461, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl153}
+  - {type: line-break, offset: 2461, content: '', id: KR4d0072_WYG_007-10a01}
+  - {type: indent, offset: 2461, content: 　　, id: KR4d0072_krp_007-bkkind47}
+  - {type: 'kr:newline', offset: 2466, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl154}
+  - {type: line-break, offset: 2466, content: '', id: KR4d0072_WYG_007-10a02}
+  - {type: variant, offset: 2484, length: 18, content: 且不與二劉之増眊與隂或者猶以劉向夏侯, SBCK: ''}
+  - {type: 'kr:newline', offset: 2487, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl155}
+  - {type: line-break, offset: 2487, content: '', id: KR4d0072_WYG_007-10a03}
+  - {type: substitution, offset: 2490, original: 増, replacement: 增, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4486}}
+  - {type: variant, offset: 2504, length: 5, content: 説為惑劉向, SBCK: 勞逸}
+  - {type: substitution, offset: 2504, original: 説, replacement: 說, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3528}}
+  - {type: 'kr:newline', offset: 2508, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl156}
+  - {type: line-break, offset: 2508, content: '', id: KR4d0072_WYG_007-10a04}
+  - {type: variant, offset: 2510, length: 41, content: 言皇極之建總為五福皇極之不建不能主五事下與五事齒而均獲一極猶平王之詩降而為國風夏侯, SBCK: 􅀃}
+  - {type: 'kr:newline', offset: 2529, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl157}
+  - {type: line-break, offset: 2529, content: '', id: KR4d0072_WYG_007-10a05}
+  - {type: 'kr:newline', offset: 2550, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl158}
+  - {type: line-break, offset: 2550, content: '', id: KR4d0072_WYG_007-10a06}
+  - {type: variant, offset: 2552, length: 24, content: 之言曰天久隂不雨臣下將有謀上者已而果然以劉向之説, SBCK: ''}
+  - {type: 'kr:newline', offset: 2571, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl159}
+  - {type: line-break, offset: 2571, content: '', id: KR4d0072_WYG_007-10a07}
+  - {type: substitution, offset: 2575, original: 説, replacement: 說, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3528}}
+  - {type: variant, offset: 2577, length: 68, content: 皇極之不建不可系以六極以夏侯勝之説則眊與隂不可廢是皆不然夫福極之扵五事非若庶驗也隂陽而推之律厯而求之人事而揆之庶驗之通於五事可指而言也且, SBCK: ''}
+  - {type: 'kr:newline', offset: 2592, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl160}
+  - {type: line-break, offset: 2592, content: '', id: KR4d0072_WYG_007-10a08}
+  - {type: substitution, offset: 2593, original: 説, replacement: 說, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3528}}
+  - {type: substitution, offset: 2609, original: 扵, replacement: 于, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3889}}
+  - {type: 'kr:newline', offset: 2613, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl161}
+  - {type: page-break, offset: 2613, content: '', id: KR4d0072_WYG_007-10b, image: WYG1104/WYG1104-0891d.png}
+  - {type: 'kr:newline', offset: 2613, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl162}
+  - {type: line-break, offset: 2613, content: '', id: KR4d0072_WYG_007-10b01}
+  - {type: 'kr:newline', offset: 2634, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl163}
+  - {type: line-break, offset: 2634, content: '', id: KR4d0072_WYG_007-10b02}
+  - {type: variant, offset: 2648, length: 0, content: '', SBCK: 權去矣酒有䲴肉有堇然後人不敢飲食藥可以生死然後人不以苦口爲諱去其䲴徹其堇則酒肉之權固勝於藥聖人之始作禮也其亦逆知其勢之將必如此也曰告人以誠而後人信之幸今之時吾之}
+  - {type: variant, offset: 2649, length: 1, content: 可, SBCK: 以告人者其理誠然而其事亦然故人以爲信吾}
+  - {type: variant, offset: 2651, length: 0, content: '', SBCK: 其理而天下之人知其事事有不必然者則吾之理不足以折天下之口此告語之所不及}
+  - {type: page-break, offset: 2651, content: '', id: KR4d0072_SBCK_006-4a}
+  - {type: variant, offset: 2652, length: 3, content: 今指人, SBCK: 告語之所不及必有以隂驅而潜率之於是觀之天地之間得其至神之機而竊之以爲樂兩吾見其所以濕萬物也日吾見其所以燥萬物也風吾見其所以動萬物也隱隱谹谹}
+  - {type: 'kr:newline', offset: 2655, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl164}
+  - {type: line-break, offset: 2655, content: '', id: KR4d0072_WYG_007-10b03}
+  - {type: variant, offset: 2658, length: 0, content: '', SBCK: 雷者彼何用也隂凝而不散物蹙而不遂雨之所不能濕日之所不能燥風之所不能動雷一震焉而凝者散蹙者遂}
+  - {type: variant, offset: 2659, length: 3, content: 爾為某, SBCK: 雨者曰日者曰風者以形用曰雷者以神用用莫神於聲故聖人因聲以爲樂爲之君臣父子兄弟者禮也禮之所不及而樂及焉正聲入乎耳而人皆有}
+  - {type: variant, offset: 2663, length: 3, content: 明日必, SBCK: 君事父事兄之心則禮者固吾心之所}
+  - {type: variant, offset: 2667, length: 19, content: 某福爾為某事明日必有某極是巫覡卜相之事, SBCK: ''}
+  - {type: 'kr:newline', offset: 2676, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl165}
+  - {type: line-break, offset: 2676, content: '', id: KR4d0072_WYG_007-10b04}
+  - {type: variant, offset: 2690, length: 0, content: '', SBCK: 之􅀃又}
+  - {type: variant, offset: 2691, length: 1, content: 由, SBCK: 從而不信乎詩論人之嗜欲好之有甚於生而憤憾怨怒有不顧其死於是禮之權又窮禮之法曰好色不可爲也爲人臣爲人子爲人弟不可以有怨於其君父兄也使天下之人皆不好色皆不怨其君父兄夫豈不善使人之情皆泊然而無思和易而優柔以從事於此則天下固亦大治而人之情又不能皆然好色之心歐諸其中是非不平之氣攻諸其外炎炎而生不顧利害趨死而後巳噫禮之權止於死生天下之事不至乎可以博生者則人不敢觸死以違吾法今也人之好色與人之是非不平之心勃然而發於中以爲可以博生也而先以死自處其身則死生之機固巳去矣死生之機去則禮爲無權區區舉無權之禮以強人之所不能則亂益其而禮益敗今吾告人曰必無好色必無怨而君父兄彼將遂從吾言而忘其中心所自有之情邪將不能也彼旣巳不能純用吾法將遂大弃而不顧吾法旣巳大弃而不顧則人之好色與怨其君父兄之心將遂蕩然無所隔限而易内竊妻之變與弑其君父兄之禍必反公行於天下聖人憂焉曰禁人之好色而至於􅁋禁人之怨其君父兄而至於叛患生於責人太詳好色之不絶而怨之不禁則彼將反不至于亂故聖人之道嚴於禮而通於詩禮曰必無好色必無怨而君父兄詩曰好色而無至於淫怨而君父兄而無至於叛嚴以待天下之賢人通以全天下之中人吾觀國風婉孌柔媚而卒守以正好色而不至於淫者也小雅悲傷詬讟而君臣之情卒不忍去怨而不至於叛者也故天下觀之曰聖人固許我以好色而不尤我之怨吾君父兄也許我以好色不􅁋可也不尤我之怨吾君父兄則彼雖以虐遇我我明譏而明怨之使天下明}
+  - {type: page-break, offset: 2691, content: '', id: KR4d0072_SBCK_006-4b}
+  - {type: page-break, offset: 2691, content: '', id: KR4d0072_SBCK_006-5a}
+  - {type: variant, offset: 2694, length: 0, content: '', SBCK: 則吾之怨亦得當焉不叛可也夫背聖人之法而自弃於淫叛之地者非斷不能也斷之始生於不勝人不自勝其忿然後忍弃其身}
+  - {type: variant, offset: 2695, length: 0, content: '', SBCK: 詩之敎不使人之情至於不勝也夫橋之所以爲安於舟者以有橋而言也水潦大至橋必解而舟不至於必敗故舟者所以濟橋之所不及也吁禮之權窮於易逺而有易焉窮於後丗之不信而有樂焉窮於強人而有詩焉吁聖人之慮事也蓋詳書論風俗之變聖人爲之也聖人因風俗之變而用其權聖人之權用於當丗而風俗之變益甚以至於不可復反幸而又有聖人焉承其後而維之則天下可以復治不幸其後無聖人其變窮而無所復入則巳矣昔者}
+  - {type: page-break, offset: 2695, content: '', id: KR4d0072_SBCK_006-5b}
+  - {type: variant, offset: 2696, length: 1, content: 以, SBCK: 甞}
+  - {type: 'kr:newline', offset: 2697, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl166}
+  - {type: line-break, offset: 2697, content: '', id: KR4d0072_WYG_007-10b05}
+  - {type: variant, offset: 2697, length: 1, content: 為, SBCK: 欲}
+  - {type: variant, offset: 2698, length: 1, content: 皇, SBCK: 觀}
+  - {type: variant, offset: 2699, length: 1, content: 極, SBCK: 古}
+  - {type: variant, offset: 2701, length: 3, content: 建五事, SBCK: 變而不可得也於詩見啇與周焉而不詳及觀書然後見堯舜之時與三代之相變如此之亟也自堯而至於商其變也}
+  - {type: variant, offset: 2706, length: 0, content: '', SBCK: 聖人}
+  - {type: variant, offset: 2707, length: 4, content: 五福皆應, SBCK: 承之故無憂至於周而天下之變窮矣忠之變而入於質質之變而入於文其勢便也及夫文之變而又欲反之於忠也是猶欲移江河而行之山之人之喜文而惡質與忠也猶水之}
+  - {type: variant, offset: 2712, length: 3, content: 曰應某, SBCK: 肯避下而就髙也彼其始未嘗文焉故忠質而不辭今吾日食之以太牢而欲使之復茹其菽哉嗚呼其後無聖人其變窮而無所復入則巳矣周之後而無王焉固也其始之制其風俗也固不容爲其後者計也而又適不值乎聖人固也後之無王者也當堯之時舉天下而授之舜舜得尭之天下而又授之禹方尭之未授天下於舜也天下未甞聞有如此之}
+  - {type: variant, offset: 2716, length: 0, content: '', SBCK: 也度其當時之民莫不以爲大怪也然而舜與禹也受而居之安然若天下固其所有而其祖宗旣巳爲之累數十丗}
+  - {type: page-break, offset: 2716, content: '', id: KR4d0072_SBCK_006-6a}
+  - {type: variant, offset: 2717, length: 3, content: 必某福, SBCK: 未甞與其民道其所以當得天下之故}
+  - {type: 'kr:newline', offset: 2718, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl167}
+  - {type: line-break, offset: 2718, content: '', id: KR4d0072_WYG_007-10b06}
+  - {type: variant, offset: 2721, length: 2, content: 皇極, SBCK: 又未甞恱之以利而開之以丹朱商均之}
+  - {type: variant, offset: 2724, length: 19, content: 建五事皆失而六極皆應不曰應某事者必某極, SBCK: 肖之其意以爲天下之民以我爲當在此位}
+  - {type: 'kr:newline', offset: 2739, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl168}
+  - {type: line-break, offset: 2739, content: '', id: KR4d0072_WYG_007-10b07}
+  - {type: variant, offset: 2744, length: 9, content: 五事之間得與失參焉, SBCK: ''}
+  - {type: variant, offset: 2756, length: 8, content: 曰必某福必某極應, SBCK: 俟乎援天以神之譽巳以固之}
+  - {type: 'kr:newline', offset: 2760, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl169}
+  - {type: line-break, offset: 2760, content: '', id: KR4d0072_WYG_007-10b08}
+  - {type: variant, offset: 2765, length: 22, content: 亦曰福與極參焉耳今劉以為皇極建而為五事主故加, SBCK: 湯}
+  - {type: 'kr:newline', offset: 2781, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl170}
+  - {type: page-break, offset: 2781, content: '', id: KR4d0072_WYG_007-11a, image: WYG1104/WYG1104-0892a.png}
+  - {type: 'kr:newline', offset: 2781, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl171}
+  - {type: line-break, offset: 2781, content: '', id: KR4d0072_WYG_007-11a01}
+  - {type: variant, offset: 2788, length: 3, content: 五福及, SBCK: 伐桀也囂囂然數}
+  - {type: variant, offset: 2792, length: 9, content: 不建也不加之以六極, SBCK: 罪}
+  - {type: 'kr:newline', offset: 2802, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl172}
+  - {type: line-break, offset: 2802, content: '', id: KR4d0072_WYG_007-11a02}
+  - {type: variant, offset: 2803, length: 31, content: 平王之詩為説其意以為不建則不能為五事主故不加之六極以為貶也今有, SBCK: 告}
+  - {type: substitution, offset: 2808, original: 説, replacement: 說, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3528}}
+  - {type: 'kr:newline', offset: 2823, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl173}
+  - {type: line-break, offset: 2823, content: '', id: KR4d0072_WYG_007-11a03}
+  - {type: variant, offset: 2835, length: 6, content: 有九命之爵及, SBCK: 如曰彼}
+  - {type: variant, offset: 2843, length: 11, content: 而曰削其爵使至一命以貶, SBCK: 我伐}
+  - {type: 'kr:newline', offset: 2844, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl174}
+  - {type: line-break, offset: 2844, content: '', id: KR4d0072_WYG_007-11a04}
+  - {type: variant, offset: 2855, length: 3, content: 曰貶可, SBCK: 冝}
+  - {type: variant, offset: 2859, length: 98, content: 此猶平王之詩降而為國風曰降可也若夫有罪人當具五刑而曰是人也罪大不當加之以五刑姑以墨辟論以重其責是得為重其責耶今欲重不建之罪不曰六極皆應而曰獨弱之極應乃引平王之詩以為説平王之詩固不然也且彼聖人者豈以, SBCK: 旣又懼}
+  - {type: 'kr:newline', offset: 2865, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl175}
+  - {type: line-break, offset: 2865, content: '', id: KR4d0072_WYG_007-11a05}
+  - {type: 'kr:newline', offset: 2886, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl176}
+  - {type: line-break, offset: 2886, content: '', id: KR4d0072_WYG_007-11a06}
+  - {type: 'kr:newline', offset: 2907, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl177}
+  - {type: line-break, offset: 2907, content: '', id: KR4d0072_WYG_007-11a07}
+  - {type: 'kr:newline', offset: 2928, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl178}
+  - {type: line-break, offset: 2928, content: '', id: KR4d0072_WYG_007-11a08}
+  - {type: substitution, offset: 2941, original: 説, replacement: 說, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3528}}
+  - {type: 'kr:newline', offset: 2949, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl179}
+  - {type: page-break, offset: 2949, content: '', id: KR4d0072_WYG_007-11b, image: WYG1104/WYG1104-0892b.png}
+  - {type: 'kr:newline', offset: 2949, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl180}
+  - {type: line-break, offset: 2949, content: '', id: KR4d0072_WYG_007-11b01}
+  - {type: variant, offset: 2960, length: 8, content: 福與極止扵五與六, SBCK: 民不巳恱也則又囂囂然以言柔之曰萬方有罪在子一人予一人有罪無以尔萬方如曰我如是而是尔之君尔可以許我焉尔吁亦旣薄矣至於武王而又自言其先祖父偕有顯功旣巳受命而死其大業不克終今我奉承其志舉兵而東伐而東國之士女束帛以迎我紂之兵倒戈以納我吁又甚矣如曰吾家之當爲天子乆矣如此乎民之欲我速入啇也伊尹之在商也如周公之在周也伊尹攝位三年而無一言以自解周公爲之紛紛乎急於自䟽其非􅆲也夫固由風俗之變而後用其權權用而風俗成吾安坐而鎭之夫孰知夫風俗之變而不復反也春秋論賞罰者天下之公也是非者一人之私也位之所在則聖人以其權爲天下之公而天下以懲以勸道之所在則聖人以其權爲一人之私而天下以榮以辱周之衰也位不在夫子而道在焉夫子以其權是非天下可也而春秋賞人之功赦人之罪去人之族絶人之國貶人之爵諸侯而或書其名大夫而或書其字不惟其法惟其意不徒曰此是此非而賞罰加焉則夫子固曰我可以賞罰人矣賞罰人者天子諸侯事也夫子病天下之諸侯大夫􅆫天子諸侯之事而作春秋}
+  - {type: page-break, offset: 2960, content: '', id: KR4d0072_SBCK_006-6b}
+  - {type: substitution, offset: 2964, original: 扵, replacement: 于, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3889}}
+  - {type: 'kr:newline', offset: 2970, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl181}
+  - {type: line-break, offset: 2970, content: '', id: KR4d0072_WYG_007-11b02}
+  - {type: variant, offset: 2970, length: 4, content: 哉蓋亦舉, SBCK: 則爲之}
+  - {type: variant, offset: 2975, length: 2, content: 大槩, SBCK: 何以責天下位公也道私也私不勝公則道不勝位位之權得以賞罰而道之權不過於是非道在我矣而不得爲有位者之事則天下皆曰位之不可􅆫也如此不然天下其誰不曰道在我則是道者位之賊也曰天子豈誠賞罰之邪徒曰賞罰之}
+  - {type: variant, offset: 2978, length: 0, content: '', SBCK: 庸何傷曰我非君也非吏也執塗之人而告之曰某爲善某爲惡可也繼之曰某爲善吾賞之某爲惡吾誅之則人有不笑我者乎}
+  - {type: page-break, offset: 2978, content: '', id: KR4d0072_SBCK_006-7a}
+  - {type: variant, offset: 2979, length: 0, content: '', SBCK: 子之賞罰何以異此然則何足以爲夫子何足以爲春秋曰夫子之作春秋也非曰孔氏之書也又非曰我作之也賞罰之權不以自與也曰此魯之書也魯作之也有善而賞之曰魯賞之也有惡而罰之曰魯罰之也何以知之曰夫子繫易謂之繫辭言孝謂之孝經皆自名之則夫子私之也而春秋者魯之所以名史而夫子託焉則夫子公之也公之以魯史之名則賞罰之權固在魯矣春秋之賞罰自魯而及于}
+  - {type: variant, offset: 2980, length: 1, content: 地, SBCK: 下天子}
+  - {type: variant, offset: 2982, length: 6, content: 間非人力所為, SBCK: 權也魯之賞罰不出境}
+  - {type: variant, offset: 2989, length: 0, content: '', SBCK: 以天子之權與之何也曰天子之權在周夫子不得巳而以與魯也武王之崩也天子之位當在成王而成王幼周公以爲天下不}
+  - {type: 'kr:newline', offset: 2991, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl182}
+  - {type: line-break, offset: 2991, content: '', id: KR4d0072_WYG_007-11b03}
+  - {type: variant, offset: 2991, length: 11, content: 為驗者多矣聖人取其尤大, SBCK: 無賞罰故不得巳}
+  - {type: variant, offset: 3003, length: 0, content: '', SBCK: 攝天子之位以賞罰天下以存周室周之東遷也天子之權當在平王而平王昬故夫子亦曰天下不}
+  - {type: variant, offset: 3005, length: 0, content: '', SBCK: 無賞罰而魯周公之國也居魯之地者宜如周公不得巳而假天子之權以賞罰天下以尊周室故以天子之權與之也然則假天子之權宜如何曰如齊􅁊晉文可也夫子欲魯如齊􅁊晉文而不遂以天子之權與齊晉者何也齊􅁊晉文陽爲尊周而實欲富強其國故夫子與其事而不與其心周公心存王室雖其子孫不能繼而夫子思周公而許其假天子之權以賞罰天下其意曰}
+  - {type: page-break, offset: 3005, content: '', id: KR4d0072_SBCK_006-7b}
+  - {type: variant, offset: 3006, length: 1, content: 所, SBCK: 周}
+  - {type: variant, offset: 3007, length: 1, content: 兼, SBCK: 公}
+  - {type: variant, offset: 3008, length: 1, content: 者, SBCK: 之}
+  - {type: variant, offset: 3009, length: 1, content: 五, SBCK: 心}
+  - {type: variant, offset: 3011, length: 4, content: 使其餘者, SBCK: 後}
+  - {type: 'kr:newline', offset: 3012, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl183}
+  - {type: line-break, offset: 3012, content: '', id: KR4d0072_WYG_007-11b04}
+  - {type: variant, offset: 3017, length: 1, content: 遂, SBCK: 行􅁊文之事此其所以不與齊晉而與魯也夫子亦知魯君之才不足以行周公之事矣顧其心以爲今之天下無周公故至此是故以天子之權與其子孫所以}
+  - {type: variant, offset: 3019, length: 22, content: 焉今也力分其一端以為二而必曰隂為隂雨為雨且經, SBCK: 思周公}
+  - {type: 'kr:newline', offset: 3033, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl184}
+  - {type: line-break, offset: 3033, content: '', id: KR4d0072_WYG_007-11b05}
+  - {type: variant, offset: 3042, length: 27, content: 庶驗有曰暘矣而豈獨遺隂哉蓋隂之極盛於雨而聖人舉其極者言, SBCK: 意}
+  - {type: 'kr:newline', offset: 3054, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl185}
+  - {type: line-break, offset: 3054, content: '', id: KR4d0072_WYG_007-11b06}
+  - {type: variant, offset: 3072, length: 1, content: 二, SBCK: 春}
+  - {type: variant, offset: 3073, length: 1, content: 劉, SBCK: 秋}
+  - {type: 'kr:newline', offset: 3075, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl186}
+  - {type: line-break, offset: 3075, content: '', id: KR4d0072_WYG_007-11b07}
+  - {type: variant, offset: 3075, length: 7, content: 傳金不従革與傳, SBCK: 法皆周公之法而又詳内而畧外此其意欲魯法周公之所爲且先自治而後治人也明矣夫子歎禮樂征伐自諸侯出而田}
+  - {type: substitution, offset: 3078, original: 従, replacement: 從, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4395}}
+  - {type: variant, offset: 3083, length: 10, content: 雨也乃言雷電雨雪皆在, SBCK: 弑其君則沭浴}
+  - {type: variant, offset: 3094, length: 9, content: 獨扵此别雨與隂何也, SBCK: 請討}
+  - {type: substitution, offset: 3095, original: 扵, replacement: 于, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3889}}
+  - {type: 'kr:newline', offset: 3096, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl187}
+  - {type: line-break, offset: 3096, content: '', id: KR4d0072_WYG_007-11b08}
+  - {type: variant, offset: 3105, length: 3, content: 夏侯勝, SBCK: 天子}
+  - {type: variant, offset: 3109, length: 2, content: 言何, SBCK: 權夫子固明}
+  - {type: variant, offset: 3112, length: 4, content: 必應曰事, SBCK: 與魯也子貢之徒不逹夫子之意續經而書孔丘卒夫子旣告老矣大夫告老而卒不書而夫子獨書夫子作春秋以公天下而豈私一孔丘哉嗚呼夫子以爲魯國之書而子貢之徒以爲孔氏之書也歟遷}
+  - {type: 'kr:newline', offset: 3117, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl188}
+  - {type: page-break, offset: 3117, content: '', id: KR4d0072_WYG_007-12a, image: WYG1104/WYG1104-0892c.png}
+  - {type: 'kr:newline', offset: 3117, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl189}
+  - {type: line-break, offset: 3117, content: '', id: KR4d0072_WYG_007-12a01}
+  - {type: variant, offset: 3117, length: 0, content: '', SBCK: 之史}
+  - {type: variant, offset: 3118, length: 1, content: 幸, SBCK: 是非}
+  - {type: variant, offset: 3120, length: 1, content: 中, SBCK: 無賞罰彼亦史臣之體冝尔也後之效夫子作春秋}
+  - {type: variant, offset: 3122, length: 0, content: '', SBCK: 吾惑焉春秋有天子之權天下有君則春秋不當作天下無君則天子之權吾不知其誰與天下之人烏有如周}
+  - {type: page-break, offset: 3122, content: '', id: KR4d0072_SBCK_006-8a}
+  - {type: variant, offset: 3123, length: 7, content: 孫臣以漢為土徳, SBCK: 之後之可與者與之}
+  - {type: substitution, offset: 3129, original: 徳, replacement: 德, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4493}}
+  - {type: variant, offset: 3131, length: 6, content: 黄龍當見黄龍, SBCK: 不得其人}
+  - {type: substitution, offset: 3131, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4545}}
+  - {type: substitution, offset: 3135, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4545}}
+  - {type: 'kr:newline', offset: 3138, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl190}
+  - {type: line-break, offset: 3138, content: '', id: KR4d0072_WYG_007-12a02}
+  - {type: variant, offset: 3138, length: 2, content: 見矣, SBCK: 亂不與人}
+  - {type: variant, offset: 3141, length: 1, content: 漢, SBCK: 自}
+  - {type: variant, offset: 3142, length: 1, content: 乃, SBCK: 與}
+  - {type: variant, offset: 3143, length: 1, content: 火, SBCK: 則}
+  - {type: variant, offset: 3144, length: 1, content: 徳, SBCK: 􅆫}
+  - {type: substitution, offset: 3144, original: 徳, replacement: 德, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4493}}
+  - {type: variant, offset: 3145, length: 1, content: 也, SBCK: 不}
+  - {type: variant, offset: 3146, length: 1, content: 可, SBCK: 與}
+  - {type: variant, offset: 3147, length: 1, content: 以, SBCK: 人}
+  - {type: variant, offset: 3148, length: 1, content: 一, SBCK: 不}
+  - {type: variant, offset: 3149, length: 1, content: 黄, SBCK: 自}
+  - {type: substitution, offset: 3149, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4545}}
+  - {type: variant, offset: 3150, length: 1, content: 龍, SBCK: 與}
+  - {type: variant, offset: 3152, length: 12, content: 必謂漢為土徳耶必不可也其, SBCK: 無}
+  - {type: substitution, offset: 3157, original: 徳, replacement: 德, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4493}}
+  - {type: 'kr:newline', offset: 3159, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl191}
+  - {type: line-break, offset: 3159, content: '', id: KR4d0072_WYG_007-12a03}
+  - {type: variant, offset: 3165, length: 10, content: 謂眊者䝉矣胡復多言哉, SBCK: 與則散嗚呼後之春秋亂邪􅆫邪散邪}
+  - {type: 'kr:newline', offset: 3175, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl192}
+  - {type: line-break, offset: 3175, content: '', id: KR4d0072_WYG_007-12a04}
+  - {type: indent, offset: 3175, content: 　, id: KR4d0072_krp_007-bkkind48}
+  - {type: 'kr:newline', offset: 3175, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl193}
+  - {type: line-break, offset: 3175, content: '', id: KR4d0072_WYG_007-12a05}
+  - {type: indent, offset: 3175, content: 　, id: KR4d0072_krp_007-bkkind49}
+  - {type: 'kr:newline', offset: 3175, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl194}
+  - {type: line-break, offset: 3175, content: '', id: KR4d0072_WYG_007-12a06}
+  - {type: indent, offset: 3175, content: 　, id: KR4d0072_krp_007-bkkind50}
+  - {type: 'kr:newline', offset: 3175, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl195}
+  - {type: line-break, offset: 3175, content: '', id: KR4d0072_WYG_007-12a07}
+  - {type: indent, offset: 3175, content: 　, id: KR4d0072_krp_007-bkkind51}
+  - {type: 'kr:newline', offset: 3175, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl196}
+  - {type: line-break, offset: 3175, content: '', id: KR4d0072_WYG_007-12a08}
+  - {type: indent, offset: 3175, content: 　, id: KR4d0072_krp_007-bkkind52}
+  - {type: 'kr:newline', offset: 3175, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl197}
+  - {type: page-break, offset: 3175, content: '', id: KR4d0072_WYG_007-12b, image: WYG1104/WYG1104-0892d.png}
+  - {type: 'kr:newline', offset: 3175, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl198}
+  - {type: line-break, offset: 3175, content: '', id: KR4d0072_WYG_007-12b01}
+  - {type: indent, offset: 3175, content: 　, id: KR4d0072_krp_007-bkkind53}
+  - {type: 'kr:newline', offset: 3175, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl199}
+  - {type: line-break, offset: 3175, content: '', id: KR4d0072_WYG_007-12b02}
+  - {type: indent, offset: 3175, content: 　, id: KR4d0072_krp_007-bkkind54}
+  - {type: 'kr:newline', offset: 3175, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl200}
+  - {type: line-break, offset: 3175, content: '', id: KR4d0072_WYG_007-12b03}
+  - {type: indent, offset: 3175, content: 　, id: KR4d0072_krp_007-bkkind55}
+  - {type: 'kr:newline', offset: 3175, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl201}
+  - {type: line-break, offset: 3175, content: '', id: KR4d0072_WYG_007-12b04}
+  - {type: indent, offset: 3175, content: 　, id: KR4d0072_krp_007-bkkind56}
+  - {type: 'kr:newline', offset: 3175, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl202}
+  - {type: line-break, offset: 3175, content: '', id: KR4d0072_WYG_007-12b05}
+  - {type: indent, offset: 3175, content: 　, id: KR4d0072_krp_007-bkkind57}
+  - {type: 'kr:newline', offset: 3175, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl203}
+  - {type: line-break, offset: 3175, content: '', id: KR4d0072_WYG_007-12b06}
+  - {type: indent, offset: 3175, content: 　, id: KR4d0072_krp_007-bkkind58}
+  - {type: 'kr:newline', offset: 3175, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl204}
+  - {type: line-break, offset: 3175, content: '', id: KR4d0072_WYG_007-12b07}
+  - {type: indent, offset: 3175, content: 　, id: KR4d0072_krp_007-bkkind59}
+  - {type: 'kr:newline', offset: 3175, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl205}
+  - {type: line-break, offset: 3175, content: '', id: KR4d0072_WYG_007-12b08}
+  - {type: indent, offset: 3175, content: 　, id: KR4d0072_krp_007-bkkind60}
+  - {type: variant, offset: 3178, length: 1, content: 巻, SBCK: 卷第六嘉祐集卷弟}
+  - {type: page-break, offset: 3178, content: '', id: KR4d0072_SBCK_006-8b}
+  - {type: page-break, offset: 3178, content: '', id: KR4d0072_SBCK_007-1a}
+  - {type: substitution, offset: 3178, original: 巻, replacement: 卷, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3741}}
+  - {type: 'kr:newline', offset: 3180, content: '
+
+      ', id: KR4d0072_krp_007-bkkkrnewl206}
+  - {type: variant, offset: 3180, length: 0, content: '', SBCK: 趙郡蘇洵太玄論太玄揔例太玄論太玄}
+  back: []
+hash: sha256:0ff7158823c749a50230b559aedca157b0051c943865ca271d932e2abb087f1e

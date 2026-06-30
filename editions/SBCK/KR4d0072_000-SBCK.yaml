@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4d0072/SBCK/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 嘉祐集
+  edition:
+    short: SBCK
+    label: 【四部叢刊】
+  date: '2015-08-24 23:52:53.792389'
+  source:
+    repository: kanripo
+    path: KR4d0072/KR4d0072_000.txt
+hash: sha256:dde70d7a01730bfb6d265b0f1bd42dfcab6e1622ec3583474ed361c5fa6e5f82
