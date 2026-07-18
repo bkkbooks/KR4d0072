@@ -248,6 +248,7 @@ markers:
   - {type: line-break, offset: 700, content: '', id: KR4d0072_WYG_007-3a08}
   - {type: indent, offset: 700, content: 　　, id: KR4d0072_krp_007-bkkind7}
   - {type: punctuation, offset: 704, content: (, id: KR4d0072_krp_007-bkkpn1}
+  - {type: voice, offset: 704, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 706, content: /, id: KR4d0072_krp_007-bkkpn2}
   - {type: punctuation, offset: 706, content: ), id: KR4d0072_krp_007-bkkpn3}
   - {type: 'kr:newline', offset: 706, content: '
@@ -1159,4 +1160,4 @@ markers:
       ', id: KR4d0072_krp_007-bkkkrnewl206}
   - {type: variant, offset: 3180, length: 0, content: '', SBCK: 趙郡蘇洵太玄論太玄揔例太玄論太玄}
   back: []
-hash: sha256:fdb45a0a98b57b44b831ce1e408932722f6d6282a706f918b4791a301227c97a
+hash: sha256:1734e8f493175d0b43f66c6ae19074dfa8ee7addcc36d679dbea334a048ee932

@@ -130,6 +130,7 @@ markers:
   - {type: line-break, offset: 327, content: '', id: KR4d0072_WYG_014-2a04}
   - {type: variant, offset: 332, length: 1, content: 世, SBCK: 丗}
   - {type: punctuation, offset: 342, content: (, id: KR4d0072_krp_014-bkkpn1}
+  - {type: voice, offset: 342, length: 16, name: note, id: n1}
   - {type: punctuation, offset: 348, content: /, id: KR4d0072_krp_014-bkkpn2}
   - {type: punctuation, offset: 354, content: ), id: KR4d0072_krp_014-bkkpn3}
   - {type: 'kr:newline', offset: 354, content: '
@@ -512,6 +513,7 @@ markers:
   - {type: indent, offset: 983, content: 　, id: KR4d0072_krp_014-bkkind88}
   - {type: punctuation, offset: 985, content: (, id: KR4d0072_krp_014-bkkpn7}
   - {type: variant, offset: 985, length: 1, content: 缺, SBCK: ''}
+  - {type: voice, offset: 985, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 986, content: /, id: KR4d0072_krp_014-bkkpn8}
   - {type: punctuation, offset: 986, content: ), id: KR4d0072_krp_014-bkkpn9}
   - {type: indent, offset: 986, content: 　, id: KR4d0072_krp_014-bkkind89}
@@ -1874,4 +1876,4 @@ markers:
       ', id: KR4d0072_krp_014-bkkkrnewl323}
   - {type: variant, offset: 4682, length: 0, content: '', SBCK: 趙郡􅂫洵張益州畫像記彭州圎􅁴院記極樂院造六菩薩記木山記老翁井銘王荆州畫像賛吳道子畫五星賛仲兄字文甫􅀃名二子􅀃送石昌言使北引丹稜楊君墓誌銘祭史彦輔文祭任氏姊文祭亡妻文祭姪位文祭史親家祖母文議脩禮書狀張益州畫像記}
   back: []
-hash: sha256:a2a2bed06baafe1c120beb0191e5d4d43f37e1fd85cab4eb38a375e8aa7284a7
+hash: sha256:bf5c52a97445ae58133cabbd3b8a157b9ddcd9e007114036c86c488a886e0d03
